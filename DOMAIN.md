@@ -54,8 +54,16 @@ npm run skill-demand -- data/examples/skill-demand/example-postings.json \
 - The skill taxonomy is human-curated and dated — it does not auto-discover new
   tools/frameworks. Treat a "0 mentions" result for something you know is common
   as a taxonomy gap, not a verified absence.
-- No real, committed posting-text dataset exists yet in this repo; the example
+- No real, committed posting-text dataset exists in this repo — real postings
+  belong in `private/`, gitignored (see `private/README.md`). The example
   fixture is synthetic-but-realistic, built to the same unified job-record schema
-  the upstream engine's ATS pipeline uses. A real run requires real postings
-  supplied by the user (e.g. exported from the upstream engine's `ats:scan`
-  output), kept private if they contain non-public data.
+  the upstream engine's ATS pipeline uses.
+- **Real run, 2026-08-14** (`logs/RUN_LOG.md`): pulled 1,702 real, live postings
+  from Anthropic, Databricks (Greenhouse) and Palantir (Lever) via the upstream
+  engine's own production scrapers. Use `python3 -m scrapers.greenhouse.scraper`
+  / `scrapers.lever.scraper` from `the-reallocation-engine/scripts/ats/` to get
+  real data — the JS `ats:scan` pipeline does **not** capture `description_text`
+  at all and cannot feed this tool. Even the Python scrapers vary by source: the
+  Greenhouse scraper never populates `description_text` (a bug in that scraper,
+  not this tool), so 1,437 of the 1,702 real postings were correctly rejected by
+  the schema gate. Only Lever-sourced postings were usable in that run.

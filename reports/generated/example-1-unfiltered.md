@@ -4,7 +4,7 @@
 
 ## In short
 
-**28 of 28 postings matched — enough data to trust this ranking.** Top skill: **Python (82% of postings)**.
+**28 of 28 postings matched — clears the sample-size floor (≥ 20).** Top skill: **Python (82% of postings)**.
 
 
 ## Full ranked list (24 skills found across 28 candidate postings)

@@ -83,7 +83,14 @@ node scripts/score/skill-demand-monitor.test.mjs
 4. **Small-sample false confidence.** Passing the `--min-sample` gate (default 20)
    is a floor, not proof of statistical power. A role filter narrow enough to just
    clear the floor can still produce a thin ranking that reads as more authoritative
-   than 20-odd postings actually support.
+   than 20-odd postings actually support. `--min-sample` can also be overridden
+   below the tool's own default — the report will loudly flag this
+   (`min_sample_overridden_below_default`) when it happens, but nothing stops a
+   caller from lowering it just to force a ranking out. Found the hard way: an
+   early version's "In short" line unconditionally said "enough data to trust this
+   ranking" whenever the gate mechanically passed, even with `--min-sample 2` —
+   fixed in `logs/RUN_LOG.md`'s 2026-08-14 real-run entry, but a reminder that a
+   gate can pass and still not mean what a casual reader assumes it means.
 5. **Profile-gap judgment.** `has_evidence: false` is a verifiable fact about
    whether a skill label appears in a supplied profile file — it is not a
    recommendation. Treating the resulting gap list as "learn this first" prescriptive
@@ -91,3 +98,12 @@ node scripts/score/skill-demand-monitor.test.mjs
    not make; frequency and profile-evidence are reported as facts about the input,
    and prioritizing among them is left to the human (see the report's own
    verified-vs-inferred section).
+6. **Upstream data-source quality varies and this tool cannot detect why.** Real
+   Greenhouse postings pulled via the upstream engine's own production scraper
+   arrive with `description_text` always empty — that scraper's `normalize_job()`
+   hardcodes the field to `""` regardless of what the API returns, a limitation in
+   that scraper, not in this tool. This tool's schema gate correctly rejects those
+   records (`missing_description_text`) rather than silently ranking on titles
+   alone, but it cannot tell you *why* an ATS source is thin — only that it is. See
+   `logs/RUN_LOG.md`'s 2026-08-14 real-run entry: 1,437 of 1,702 real postings from
+   Anthropic and Databricks were rejected for exactly this reason.

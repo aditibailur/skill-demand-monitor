@@ -122,11 +122,11 @@ function renderMarkdown(result, meta) {
     o.push(`**No postings matched "${meta.roleFilter}."** Nothing to report — try a broader or differently-worded role filter, or check that your postings actually contain that title.\n`);
   } else if (result.status === 'insufficient_sample') {
     o.push(`## In short\n`);
-    o.push(`**Only ${result.candidate_count} posting(s) matched — not enough to trust a ranking** (need at least ${CONFIG.min_sample}). This is the tool refusing to guess rather than showing you a confident-looking answer built on too little data. Broaden your role filter or collect more postings and try again.\n`);
+    o.push(`**Only ${result.candidate_count} posting(s) matched — not enough to trust a ranking** (need at least ${result.min_sample_used}). This is the tool refusing to guess rather than showing you a confident-looking answer built on too little data. Broaden your role filter or collect more postings and try again.\n`);
   } else {
     const top = result.skills[0];
     o.push(`## In short\n`);
-    o.push(`**${result.candidate_count} of ${result.total_postings_ingested} postings matched${meta.roleFilter ? ` "${meta.roleFilter}"` : ''} — enough data to trust this ranking.** Top skill: **${top ? `${top.label} (${((top.posting_count / result.candidate_count) * 100).toFixed(0)}% of postings)` : 'none found'}**.${result.low_coverage ? ' **Caution:** many postings matched no known skill — see the coverage warning below.' : ''}\n`);
+    o.push(`**${result.candidate_count} of ${result.total_postings_ingested} postings matched${meta.roleFilter ? ` "${meta.roleFilter}"` : ''} — clears the sample-size floor (≥ ${result.min_sample_used}).** Top skill: **${top ? `${top.label} (${((top.posting_count / result.candidate_count) * 100).toFixed(0)}% of postings)` : 'none found'}**.${result.low_coverage ? ' **Caution:** many postings matched no known skill — see the coverage warning below.' : ''}${result.min_sample_overridden_below_default ? ` **Caution: the sample-size floor was manually lowered to ${result.min_sample_used} (tool default: ${CONFIG.min_sample}) — treat this ranking with much less confidence than "cleared the gate" implies.**` : ''}\n`);
 
     const hasProfile = result.skills.some((s) => 'has_evidence' in s);
     if (hasProfile) {
@@ -153,7 +153,7 @@ function renderMarkdown(result, meta) {
     if (result.status === 'role_filter_matched_nothing')
       o.push(`| 3. Sample size | not reached | gate 2 halted the run first |`);
     else
-      o.push(`| 3. Sample size | **HALT — ${result.candidate_count} < ${CONFIG.min_sample}** | min_sample=${CONFIG.min_sample} [DEFINE] |`);
+      o.push(`| 3. Sample size | **HALT — ${result.candidate_count} < ${result.min_sample_used}** | min_sample=${result.min_sample_used}${result.min_sample_overridden_below_default ? ' (overridden below default)' : ' [DEFINE]'} |`);
     o.push(`\n**Run halted at status \`${result.status}\` — no ranked list is reported.** This is a deliberate gate, not an error: printing a ranking on zero-match or too-thin a sample would be exactly the "ran, looked reasonable, was wrong" failure this project exists to avoid.\n`);
     return o.join('\n') + '\n';
   }
@@ -182,7 +182,7 @@ function renderMarkdown(result, meta) {
   o.push('|---|---|---|');
   o.push(`| 1. Schema | ${result.rejects.length ? 'partial' : 'clean'} | ${result.total_postings_ingested} ingested, ${result.valid_count} valid, ${result.rejects.length} rejected |`);
   o.push(`| 2. Role filter | ${result.gates.role_filter.filter_applied ? 'matched' : 'not applied'} | ${result.gates.role_filter.filter_applied ? `${result.gates.role_filter.matched_count} of ${result.valid_count} matched synonyms [${result.gates.role_filter.synonyms.join(', ')}]` : '—'} |`);
-  o.push(`| 3. Sample size | pass (${result.candidate_count} ≥ ${CONFIG.min_sample}) | min_sample=${CONFIG.min_sample} [DEFINE] |`);
+  o.push(`| 3. Sample size | pass (${result.candidate_count} ≥ ${result.min_sample_used}) | min_sample=${result.min_sample_used}${result.min_sample_overridden_below_default ? ` (overridden below default of ${CONFIG.min_sample})` : ' [DEFINE]'} |`);
   o.push(`| 4. Taxonomy coverage | ${result.low_coverage ? `**low coverage — ${(result.zero_hit_rate * 100).toFixed(0)}% of postings matched nothing**` : 'ok'} | coverage_floor=${(CONFIG.coverage_floor * 100).toFixed(0)}% [DEFINE] |`);
   o.push('\n*Every count above traces to specific job_ids. If you cannot find a skill\'s evidence postings, distrust the count before your confusion.*');
   return o.join('\n') + '\n';
@@ -216,6 +216,11 @@ function main() {
     valid_count: valid.length,
     rejects,
     rejects_by_reason: rejects.reduce((acc, r) => ((acc[r.reason] = (acc[r.reason] || 0) + 1), acc), {}),
+    // the ACTUAL threshold enforced this run — never assume it equals CONFIG.min_sample;
+    // a caller can override it via --min-sample, and every report must reflect what
+    // was actually checked, not the tool's own default.
+    min_sample_used: minSample,
+    min_sample_overridden_below_default: minSample < CONFIG.min_sample,
     gates: {
       role_filter: { filter_applied: roleGate.filter_applied, synonyms: roleGate.synonyms, matched_count: roleGate.candidates.length },
     },

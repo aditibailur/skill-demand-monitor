@@ -4,7 +4,7 @@
 
 ## In short
 
-**22 of 28 postings matched "ai engineer" — enough data to trust this ranking.** Top skill: **Python (100% of postings)**.
+**22 of 28 postings matched "ai engineer" — clears the sample-size floor (≥ 20).** Top skill: **Python (100% of postings)**.
 
 
 ## Full ranked list (21 skills found across 22 candidate postings)

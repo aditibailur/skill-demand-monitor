@@ -1,5 +1,134 @@
 # RUN_LOG
 
+## 2026-08-14 — first real run against live postings; a real bug found and fixed
+
+- **Recipe:** `recipes/skill-demand-monitor.md` v1.0.0
+- **By:** Aditi Bailur
+
+### What this run was
+
+The 2026-08-14 RUNNABLE-SAMPLE entry below only ran against the synthetic
+example fixture. This entry is the first run against **real, live-scraped**
+postings — the natural next step that entry's own "Open issues" section named.
+
+### Commands run (real, against real network calls)
+
+```
+cd the-reallocation-engine/scripts/ats
+python3 -m scrapers.greenhouse.scraper "Anthropic" -o /tmp/real-ats-pull/greenhouse
+python3 -m scrapers.greenhouse.scraper "Scale AI" -o /tmp/real-ats-pull/greenhouse
+python3 -m scrapers.greenhouse.scraper "Databricks" -o /tmp/real-ats-pull/greenhouse
+python3 -m scrapers.lever.scraper "Palantir" -o /tmp/real-ats-pull/lever
+# (also tried, correctly reported not_found, not an error: Perplexity, Ramp,
+#  Notion on Greenhouse; Netflix, Figma, Reddit, Attentive on Lever)
+
+# combined all four companies' normalized_jobs.json into one file (1,702 records),
+# saved to private/real-postings/2026-08-14-combined.json — gitignored, not committed
+
+node scripts/score/skill-demand-monitor.mjs private/real-postings/2026-08-14-combined.json \
+  --out-dir reports/generated --md reports/generated/real-run-1-unfiltered.md
+
+node scripts/score/skill-demand-monitor.mjs private/real-postings/2026-08-14-combined.json \
+  --role-filter "ai engineer" --out-dir reports/generated --md reports/generated/real-run-2-ai-engineer-halted.md
+
+node scripts/score/skill-demand-monitor.mjs private/real-postings/2026-08-14-combined.json \
+  --role-filter "software engineer" --out-dir reports/generated --md reports/generated/real-run-3-broader-filter.md
+```
+
+### Output (real numbers)
+
+- **1,702 real postings ingested** from 4 real companies (Anthropic 424,
+  Databricks 800, Scale AI 213 via Greenhouse; Palantir 265 via Lever).
+- **Schema gate: 265 valid, 1,437 rejected**, all `missing_description_text` —
+  see "Gaps hit" below for why.
+- **Unfiltered run:** 265 candidates, ranked, `low_coverage: true` (72% of
+  Palantir's real postings matched zero taxonomy skills — expected, since
+  Palantir's real listings skew infrastructure/defense, not AI-application
+  work this taxonomy was built for). Top real skill: Kubernetes, 20/265 (8%).
+- **`--role-filter "ai engineer"`:** only 2 real matches (both "Forward
+  Deployed AI Engineer") → `insufficient_sample`, correctly halted, no ranking.
+- **`--role-filter "software engineer"`** (broader, real-world title): 98 real
+  candidates, ranked, still `low_coverage: true`.
+
+### Plausibility audit
+
+Do the real numbers make sense before trusting them? Yes: Palantir's real job
+board is dominated by backend/infrastructure/defense-sector engineering roles,
+not foundation-model application work, so a low match rate against an
+AI-engineering-specific taxonomy (72% zero-hit) is exactly what you'd expect —
+not a sign the tool is broken. Kubernetes leading a defense-contractor's real
+engineering postings is plausible on its face.
+
+### Deliberate break attempt — found and fixed a real bug
+
+Tried to force a ranking out of the 2 real "ai engineer" postings by lowering
+the gate: `--min-sample 2`. It worked exactly as feared:
+
+- The "In short" headline said, verbatim: **"2 of 1702 postings matched 'ai
+  engineer' — enough data to trust this ranking."** — an unconditional claim
+  that fired regardless of whether the sample-size floor had been manually
+  gutted to force a pass.
+- The "Technical detail: gates" table printed **`pass (2 ≥ 20)`** — a
+  mathematically false statement, since the actual comparison used the
+  overridden value (2), not the hardcoded default (20) the table displayed.
+
+This is exactly the "ran, looked reasonable, and was wrong in exactly the way
+fluency hides" failure this project exists to prevent, discovered by trying to
+break my own contribution, not by a reviewer catching it later.
+
+**Fixed in `scripts/score/skill-demand-monitor.mjs`:** the actual `--min-sample`
+value used is now threaded through as `result.min_sample_used` and referenced
+everywhere instead of the hardcoded `CONFIG.min_sample` default; the headline
+no longer claims "enough data to trust this ranking" (replaced with the more
+precise "clears the sample-size floor"); and a new `min_sample_overridden_below_default`
+flag prints an explicit, loud caution whenever `--min-sample` is set below the
+tool's own default. Re-ran the break attempt after the fix: the gates table now
+correctly reads `pass (2 ≥ 2)`, and the headline reads "Caution: the
+sample-size floor was manually lowered to 2 (tool default: 20) — treat this
+ranking with much less confidence than 'cleared the gate' implies." All 4
+existing verification-harness cases still pass unchanged. Regenerated every
+committed report (synthetic and real) to reflect the fixed wording.
+
+### Gaps hit
+
+1. **A real, upstream data-quality gap, correctly caught, not silently
+   absorbed.** The upstream engine's own production Greenhouse scraper
+   (`scrapers/greenhouse/scraper.py`, `normalize_job()`) hardcodes
+   `description_text: ""` unconditionally — it never populates the field
+   regardless of what the Greenhouse API returns. This is a limitation in that
+   scraper (out of scope for this contribution to fix), not in
+   skill-demand-monitor. The schema gate did exactly its job: 1,437 of 1,702
+   real postings were rejected with a named reason instead of being ranked on
+   titles alone. Only Lever-sourced real data (Palantir) was usable.
+2. **The JS `ats:scan` pipeline cannot feed this tool at all** — its provider
+   layer (`scripts/ats/providers/*.mjs`) only captures `title`/`url`/`company`/
+   `location`, never `description_text`. Real data for this tool must come from
+   the Python production scrapers specifically.
+3. **The min-sample override bug**, described above — found and fixed.
+
+### What the machine could not know
+
+- Why Greenhouse-sourced postings arrived empty — the schema gate detected
+  *that* 1,437 records were unusable, not *why* the upstream scraper never
+  populates the field. Diagnosing that required reading the scraper's source.
+- Whether Palantir's real 72% zero-hit rate reflects a genuinely mismatched
+  taxonomy for this company, or whether Palantir's true AI-engineering
+  postings exist but are titled/worded in ways this taxonomy doesn't catch —
+  the coverage gate flags the uncertainty; it cannot resolve it.
+
+### Open issues
+
+- Real postings from a company that actually uses "AI Engineer" as a common
+  title (rather than the rare "Forward Deployed AI Engineer") would make a
+  more compelling real ranked-list demo than the current mostly-halted/broad
+  results. Worth trying a handful of AI-native startups' Greenhouse/Lever
+  boards specifically, description-text availability permitting.
+- Real evidence artifacts (`reports/generated/real-run-*`) show real, public
+  company names and real public job-posting URLs — no personal data, but this
+  is the repo's first committed evidence built from a real, named company
+  rather than a fictional one, worth being aware of when this is shown to
+  others.
+
 ## 2026-08-14 — skill-demand-monitor promoted DRAFT → RUNNABLE-SAMPLE
 
 - **Recipe:** `recipes/skill-demand-monitor.md` v1.0.0

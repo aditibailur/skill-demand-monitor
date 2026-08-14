@@ -12,6 +12,8 @@
   "valid_count": 28,
   "rejects": [],
   "rejects_by_reason": {},
+  "min_sample_used": 20,
+  "min_sample_overridden_below_default": false,
   "gates": {
     "role_filter": {
       "filter_applied": true,
