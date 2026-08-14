@@ -42,10 +42,19 @@ npm run skill-demand -- data/examples/skill-demand/example-postings.json \
 ## Using real data
 
 The command above runs against a synthetic example fixture. To run against
-real, live postings instead:
+real, live postings instead, one command does both steps (fetch + rank):
 
 ```bash
 pip install -r scripts/ats/requirements.txt
+npm run demo:real                                         # default companies, unfiltered
+npm run demo:real -- --role-filter "ai engineer"          # extra flags pass through to skill-demand
+```
+
+Edit `GREENHOUSE_COMPANIES` / `LEVER_COMPANIES` at the top of
+`scripts/run-real-demo.sh` to try different real companies. Or run the two
+steps yourself for full control over company lists and output paths:
+
+```bash
 npm run fetch-postings -- --greenhouse "Anthropic" --lever "Palantir" \
   -o private/real-postings/my-run.json
 npm run skill-demand -- private/real-postings/my-run.json \
