@@ -35,7 +35,8 @@ npm run verify                      # conformance: JSON/JS well-formed
 npm run doctor                      # environment + privacy-leak check
 npm run skill-demand:test           # verification harness (gate-behavior cases)
 npm run skill-demand -- data/examples/skill-demand/example-postings.json \
-  --role-filter "ai engineer" --md reports/generated/skill-demand-demo.md
+  --role-filter "ai engineer" --profile data/examples/skill-demand/example-profile.json \
+  --out-dir reports/generated --md reports/generated/skill-demand-demo.md
 ```
 
 ## Read first

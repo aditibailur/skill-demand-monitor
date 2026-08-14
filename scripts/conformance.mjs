@@ -30,7 +30,10 @@ const KIND = {
 };
 
 const DEFAULT_PATHS = [
-  'prompts', 'brand', 'recipes', 'scripts',
+  // 'prompts' and 'brand' are upstream-only dirs this project doesn't have;
+  // 'docs' is added here since this project's own docs (verified-vs-inferred,
+  // ethics-gate) live there and must not be silently unchecked.
+  'recipes', 'scripts', 'docs',
   'DOMAIN.md', 'CLAUDE.md', 'AGENTS.md', 'SNICKERDOODLE.md', 'README.md',
   'metadata.yaml', 'package.json',
 ];

@@ -52,10 +52,19 @@ Each gate is a hard stop implemented in `scripts/score/skill-demand-monitor.mjs`
 2. Run the scorer:
    ```bash
    node scripts/score/skill-demand-monitor.mjs data/examples/skill-demand/example-postings.json \
-     --role-filter "ai engineer" \
-     --md reports/generated/skill-demand-demo.md
+     --role-filter "ai engineer" --profile data/examples/skill-demand/example-profile.json \
+     --out-dir reports/generated --md reports/generated/skill-demand-demo.md
    ```
-3. Optionally add `--profile private/skills-profile.json` (a real profile) or `--profile data/examples/skill-demand/example-profile.json` (the safe synthetic example) to mark which ranked skills you already have evidence for.
+   This is the exact command that produced the committed
+   `reports/generated/skill-demand-demo.{json,md}` — run it yourself and the
+   output should match (modulo the `generated` date field). Always pass
+   `--out-dir`: without it, the JSON output defaults to landing next to the
+   input file — which, for the example fixture, means it lands inside
+   `data/examples/skill-demand/`, mixed in with the hand-authored fixtures. That
+   is a real rough edge, not a hypothetical one — see `logs/RUN_LOG.md`.
+3. To run against your own real postings and skills instead of the committed
+   example, swap the postings path and swap `--profile` to
+   `private/skills-profile.json` (gitignored — never commit a real profile).
 4. Read the gates section of the Markdown report first. If any gate halted the run, stop — do not re-run with a looser `--min-sample` or a broader filter just to force a ranked list out; that defeats the gate's purpose.
 5. If ranked, read the skill table with its evidence links before acting on it — per the verified-vs-inferred boundary at the bottom of the report.
 
