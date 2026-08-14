@@ -48,7 +48,10 @@ Each gate is a hard stop implemented in `scripts/score/skill-demand-monitor.mjs`
 
 ## 5. Workflow
 
-1. Obtain a postings file matching the unified job-record schema (unfiltered ATS-scan output, or the committed example at `data/examples/skill-demand/example-postings.json`).
+1. Obtain a postings file matching the unified job-record schema: the committed
+   example at `data/examples/skill-demand/example-postings.json`, or real data via
+   `npm run fetch-postings -- --greenhouse "Company" --lever "Company" -o private/real-postings/run.json`
+   (see `scripts/ats/README.md` for the known Greenhouse description-text gap).
 2. Run the scorer:
    ```bash
    node scripts/score/skill-demand-monitor.mjs data/examples/skill-demand/example-postings.json \

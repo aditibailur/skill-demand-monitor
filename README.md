@@ -39,9 +39,39 @@ npm run skill-demand -- data/examples/skill-demand/example-postings.json \
   --out-dir reports/generated --md reports/generated/skill-demand-demo.md
 ```
 
+## Using real data
+
+The command above runs against a synthetic example fixture. To run against
+real, live postings instead, one command does both steps (fetch + rank):
+
+```bash
+pip install -r scripts/ats/requirements.txt
+npm run demo:real                                         # default companies, unfiltered
+npm run demo:real -- --role-filter "ai engineer"          # extra flags pass through to skill-demand
+```
+
+Edit `GREENHOUSE_COMPANIES` / `LEVER_COMPANIES` at the top of
+`scripts/run-real-demo.sh` to try different real companies. Or run the two
+steps yourself for full control over company lists and output paths:
+
+```bash
+npm run fetch-postings -- --greenhouse "Anthropic" --lever "Palantir" \
+  -o private/real-postings/my-run.json
+npm run skill-demand -- private/real-postings/my-run.json \
+  --out-dir reports/generated --md reports/generated/my-real-run.md
+```
+
+`fetch-postings` wraps a copy of the upstream engine's own Greenhouse/Lever
+scrapers (see `scripts/ats/README.md` for provenance and a known limitation:
+Greenhouse-sourced postings currently arrive with no description text and
+will mostly be rejected by the schema gate — that's a bug in the upstream
+scraper, not this tool). Real scraped postings are never committed — they
+land in `private/`, which is gitignored.
+
 ## Read first
 
 - `SNICKERDOODLE.md` — the governance contract this project inherits.
 - `DOMAIN.md` — this project's index and layout.
 - `recipes/skill-demand-monitor.md` — the AI recipe (what should happen).
 - `recipes/skill-demand-monitor.card.md` — the human card (what it can/can't verify).
+- `scripts/ats/README.md` — provenance and limitations of the copied scrapers.

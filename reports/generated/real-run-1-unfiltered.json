@@ -1,0 +1,6269 @@
+{
+  "_tool": "skill-demand-monitor",
+  "_recipe": "recipes/skill-demand-monitor.md",
+  "generated": "2026-08-14",
+  "config": {
+    "min_sample": 20,
+    "coverage_floor": 0.4
+  },
+  "role_filter": null,
+  "taxonomy": "ai-engineering-skills@0.1.0",
+  "total_postings_ingested": 1702,
+  "valid_count": 265,
+  "rejects": [
+    {
+      "job_id": "8559344002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8428882002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "6918763002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8441877002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7726495002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8604614002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8593713002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8574655002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8546367002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8298792002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8330188002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569392002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8638847002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8397501002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8688812002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8688836002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8632401002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8632403002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8675320002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8495065002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7586263002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8423165002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8423167002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8590201002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7294953002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8460871002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8441865002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8431927002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8582312002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8604598002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8549044002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8465963002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8476496002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8482406002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8450551002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8441894002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8549681002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8575046002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8598012002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8548986002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8442976002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8597642002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8549046002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8687483002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8559315002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8511491002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8549248002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8516118002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8548183002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8630011002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8463063002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8637736002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8337361002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8636157002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8627553002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8656357002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8538833002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8397552002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8397564002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8397558002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8693320002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8628960002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8415095002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8644002002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8583146002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569624002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569596002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569608002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569602002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8585150002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569622002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569616002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8567843002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569606002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569600002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7896551002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8290810002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8638631002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8487145002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569610002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8506402002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8403550002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8388585002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8582308002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8614926002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8638642002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8495059002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8194916002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8438946002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8501186002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7439442002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5313313002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "6736119002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7006090002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8709386002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8472398002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8578093002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8643979002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8298018002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8357216002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8603361002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8324875002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8013809002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8589349002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8695183002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8610933002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8440900002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8686323002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8390460002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8349357002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7841080002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569540002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8440922002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8622319002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8440917002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8604250002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8634063002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8582323002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8642499002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8438960002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8349331002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8438954002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8394014002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8638637002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8638732002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8229672002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8603380002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8306218002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8583083002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8677627002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8638640002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8653573002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8641466002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8540665002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8598531002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8182383002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8449854002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8462016002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8540455002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8439047002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8611108002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8656202002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8519282002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8636159002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8441857002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8707779002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8633743002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8598732002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8643053002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8356420002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8585021002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7293607002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8501026002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8493722002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7856268002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8407869002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8480642002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569554002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569524002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569522002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569479002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569461002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569506002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569498002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569552002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569457002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569558002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569410002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569453002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569403002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569592002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569572002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569556002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8451296002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569510002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569516002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569518002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569535002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569562002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569436002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569548002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569566002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569594002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569564002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8423972002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8654148002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8486165002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8644006002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8548502002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7642125002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8223331002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8564394002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8545248002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8567320002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8642263002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8565280002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8563185002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8176503002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8557075002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8491126002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8517065002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8374096002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8612964002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8458032002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8629997002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8613192002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8445817002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8535419002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8585019002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8629163002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8337425002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8482368002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8604589002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8503068002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8074772002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8407895002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8463065002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8438975002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8645720002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8537058002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8610864002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8536432002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8660983002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8617101002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8633071002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8644000002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8643542002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8639995002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8639997002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8643998002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8604587002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7011263002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8686919002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8506061002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8613435002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8614459002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8609870002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8613194002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8557780002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8456277002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8407917002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8400559002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8400563002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8334738002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7274619002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8224828002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7274488002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7274875002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8638646002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8493724002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8521190002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8612863002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8304676002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8582991002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "6883068002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8199399002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569993002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8603402002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8495067002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8374717002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8582310002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8604610002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8582993002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569618002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8346099002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8477547002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8679970002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8621920002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8091041002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8656900002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8194599002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8520123002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5634684002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8564166002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7495457002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8109902002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7987658002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8180690002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8554840002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8604579002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8556371002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8396801002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8367942002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8638849002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8604577002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8439078002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8301830002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7641390002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7734812002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7845325002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8604591002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8635216002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8582276002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8210383002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8183195002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7477087002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8012803002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "6544435002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4799387002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8029671002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8093295002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "6779084002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8233899002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8012809002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "6544383002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5048461002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7647369002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "6936994002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8012800002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4513122002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "6544325002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8715639002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5445641002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8099342002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "6544403002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7898766002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8029679002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "6318503002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7934782002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8211648002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7654347002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8027404002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8602402002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7647353002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7619810002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7619811002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7274459002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8350956002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8350959002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8230883002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8567957002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8568420002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8509683002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8620637002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8554470002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8340837002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8517068002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8567991002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8585599002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8025494002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8239195002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8615245002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8600818002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8687202002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8540267002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7872746002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7807722002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8421894002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7651326002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7651345002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7319791002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8303015002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8303014002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8303017002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8303020002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7934466002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7274557002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7274563002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8493002002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8433583002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8439350002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7274908002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7274902002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8422484002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8422483002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8422481002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8422477002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8407527002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8351765002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8029666002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8012650002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8012658002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8012691002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8029677002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8341810002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8345074002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8202670002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8560779002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8635225002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8595160002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569633002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8661245002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8628080002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8633225002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7896350002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8576249002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8633227002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8607718002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8608603002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8641892002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8603684002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8605160002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8437008002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8531153002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5898477002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8559339002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "6356702002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8625636002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8563181002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8609868002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8637781002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "6117719002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569640002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8560496002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8675572002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "6328361002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "6328388002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8604468002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8605158002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8637768002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8502991002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8085877002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8231231002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8568015002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8567993002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8568009002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8567985002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8568029002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8568023002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "6545547002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8661758002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8434341002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8407197002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8675568002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8437012002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8681148002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8437024002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8637758002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8438777002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8633741002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8625638002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8469086002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "6049142002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8487768002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8629113002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8382743002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7811355002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8593505002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8585164002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8649971002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8692962002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8337429002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8622164002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8604603002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8604605002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8546365002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8610773002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8603400002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8627549002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8570007002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8645429002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8570003002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8459031002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8611106002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8105504002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8549058002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8469076002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8646549002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8125173002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8428818002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8568151002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8632399002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8644183002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8469396002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8530605002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8510921002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8621706002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8436912002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8190108002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8467083002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8570001002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8638648002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8641474002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8523677002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8487325002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8583037002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8586460002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8549259002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8362737002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8516116002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8578144002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8568173002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8632188002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8514430002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8645054002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8534142002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8656207002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8461193002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8494153002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8461163002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8461168002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8461218002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8461220002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8461219002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8461258002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8461251002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8461243002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8461241002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8461239002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8461226002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8461222002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8488399002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8438791002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8592908002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8592937002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8592942002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8592938002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8592952002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8592951002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8592928002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8592939002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8645052002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8494148002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8371312002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8494142002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8494143002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8494144002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8494145002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8494146002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8341313002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8494154002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8494156002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8494155002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8356289002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8423310002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8647669002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8643895002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8647667002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8647668002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8647670002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8647675002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8647677002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8439172002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8493168002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8625462002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8574912002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8555871002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8627551002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7914730002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8540678002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8532695002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8673111002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8567602002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7959180002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8438767002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8572876002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8682223002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8496009002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8568035002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8612968002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8568043002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8431931002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8535812002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8614656002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8568033002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8604596002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8073294002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8604583002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8341135002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8458134002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8493152002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8638943002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8429978002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8517577002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8200462002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8200284002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8136071002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8136204002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8235785002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7680573002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8326570002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8326513002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "6322654002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7863522002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7863365002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8203285002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8186386002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8387085002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8493857002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8439170002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8587088002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8679980002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8618455002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8220814002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7643201002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8379331002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8416951002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8617901002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8493170002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8211450002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8211452002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8512856002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8632383002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8622162002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8620635002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8614977002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8593411002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8682362002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8476064002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8417656002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8537033002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8620285002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8615045002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8567976002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8568013002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8476403002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8567849002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8568025002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8641242002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8583085002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8458028002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8522046002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8437076002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8657746002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8453645002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8353049002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8397493002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8221491002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8589187002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8609866002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8593371002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8415130002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8606312002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8368205002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8622166002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8646516002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8486484002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8569631002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8623640002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8417654002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8584983002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8415025002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8625656002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8642617002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8568122002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8555674002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8220902002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7823561002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8519396002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8524420002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8524422002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7630152002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8555864002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8285949002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8462811002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8391889002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8575251002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8575248002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7993609002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8661359002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8445428002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8445423002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8185059002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8444598002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8589172002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8606459002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8468436002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8367022002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8367021002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8367019002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8367023002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5507088002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7069793002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8178287002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8554477002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7839474002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8554463002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8479031002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8530855002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8399551002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "6704975002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8220836002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8220840002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8401114002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8614863002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8643452002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8508943002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8584704002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8519350002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7649409002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7649411002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8560772002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8427940002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8420609002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8679974002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7110509002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7110499002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8420607002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8427954002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8394060002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8637368002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8604954002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8430837002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8612870002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8026634002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7882009002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8691490002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8635182002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8532681002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8560783002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8635188002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8509536002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8532682002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8552484002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8582271002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8578177002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8012814002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8029674002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "6544443002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8320187002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7984907002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "6779232002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "6779233002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5408888002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8093293002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8374611002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7642799002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "6716344002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8032546002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8416959002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8584144002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "6544386002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8012818002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5646866002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7601565002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7601572002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7652016002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5646855002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "6544364002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8012831002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "6937001002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8224683002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8649279002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8637143002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8384595002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8037500002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8099343002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8509534002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8202698002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8202700002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7994790002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7994801002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7648674002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8200692002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8201686002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8476582002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7958982002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8298247002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8211647002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7654349002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7111068002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8593107002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7648669002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8328675002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8517555002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8439348002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8295792002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7958688002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7994759002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7994770002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8663972002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8639477002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7979523002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8493148002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8521198002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8589169002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8643831002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8622413002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8626215002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8652590002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8431457002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8441884002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8628029002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8656210002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8353248002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8431459002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8466807002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8353246002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8371412002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8191741002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8458710002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8479027002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8479029002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8585188002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8644185002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8633152002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8596443002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8599138002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8648999002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8645718002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "7698278002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8438124002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8399878002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8482037002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8482086002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8651161002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8604608002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8654620002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8431924002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "8628958002",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4715970005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4715976005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4654510005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4703343005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4520320005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4716453005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4717105005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4717977005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4609736005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4472223005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4588236005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4655244005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4655240005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4413992005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4723638005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4717974005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4694836005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4720163005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4718940005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4713532005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4709157005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4674863005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4690504005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4718618005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4702890005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4669229005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4718559005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4708587005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4722819005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4716445005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4687052005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4687050005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4716836005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4593823005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4687384005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4692198005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4692188005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4625271005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4595555005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4719479005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4709132005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4709129005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4646946005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4689917005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4689919005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4699572005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4717642005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4518690005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4717648005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4670010005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4613327005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4565836005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4688021005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4593571005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4724276005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4644742005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4673051005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4713648005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4481921005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4602177005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4536659005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4720573005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4694861005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4720975005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4701543005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4662232005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4716908005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4709439005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4706142005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4708811005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4712321005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4696072005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4715714005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4708171005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4718258005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4665557005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4704551005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4651614005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4613333005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4565834005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4413274005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4711544005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4661650005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4661647005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4660340005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4625345005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4625344005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4625341005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4718431005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4612329005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4591782005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4534631005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4687588005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4723002005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4723290005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4720900005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4671740005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4599202005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4699779005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4589749005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4650514005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4722998005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4723000005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4651559005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4720969005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4693082005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4521238005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4695042005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4693078005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4675684005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4675694005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4677657005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4696595005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4702657005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4717574005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4711741005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4684073005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4646888005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4643029005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4718314005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4720501005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4720213005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4611776005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4709281005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4720216005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4663533005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4713597005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4709123005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4720478005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4694863005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4676606005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4673310005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4631848005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4714527005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4720422005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4721008005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4654897005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4717101005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4637484005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4591298005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4715352005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4711898005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4674911005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4694869005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4658162005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4488520005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4712678005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4718311005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4684808005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4722512005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4673771005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4630032005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4708221005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4536653005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4513943005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4363623005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4591300005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4710484005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4715325005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4594879005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4703527005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4302243005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4612282005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4655050005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4663481005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4642876005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4554440005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4722811005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4712145005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4720050005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4720487005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4694865005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4676610005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4673314005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4599700005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4625337005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4612403005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4649903005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4569678005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4529529005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4713608005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4674913005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4689909005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4683446005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4620719005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4574113005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4722944005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4282118005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4722928005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4702122005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4658316005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4607930005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4704285005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4648176005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4716431005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4689954005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4689950005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4689947005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4717701005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4618046005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4611533005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4692201005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4699806005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4711993005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4693449005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4699033005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4711995005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4703275005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4633072005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4702795005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4609494005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4611448005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4722941005",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5101378008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4461450008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5208218008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5383242008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5382750008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5215052008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5023394008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5183044008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5183051008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5183053008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5358148008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5076109008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5226862008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5192805008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5383335008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5140405008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4461444008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5079511008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5300430008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5057647008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5227641008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5116927008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5385590008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5385588008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5383710008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5379593008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5176201008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5366149008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5364336008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5358112008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5291731008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5237030008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5369181008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5270072008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5270065008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5142971008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5142966008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5074052008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5208289008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5275765008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5385653008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5164551008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5240487008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5207565008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5385546008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5385559008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5385557008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5271060008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5271063008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5264820008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5149725008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5311686008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5251699008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5388726008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5387027008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5382792008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5339199008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5227415008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5227845008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5227413008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5215141008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4956672008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5125387008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5240422008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5184585008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5197529008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5196852008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5161402008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5232055008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5209196008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5383596008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5234538008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5205735008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5196219008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5345466008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5166178008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5076754008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5358120008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5309805008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5301112008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5236531008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5255912008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4741104008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4980335008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5361472008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4741102008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5223093008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5322723008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5013366008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5371065008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5117296008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5219971008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5227904008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5118189008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5194670008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5196023008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5196014008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5160180008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5104753008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5341664008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5218573008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5104754008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4959329008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4983646008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5104755008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5383708008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5383706008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5367417008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5385626008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4610158008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4980436008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5344577008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5358098008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5358090008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5386793008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5079133008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5358088008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5197562008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5357947008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5302966008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5097186008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5186067008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5368476008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5267707008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5162711008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4423394008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5079916008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5382033008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5378092008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5286362008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5191636008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5192104008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5388719008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5229804008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5288959008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5369755008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5358100008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5237923008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5171187008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5197551008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5365524008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5383704008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5380261008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5205495008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5382744008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5123851008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5380744008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5383388008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5358118008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5385762008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5385764008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5370555008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5116820008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5326358008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5274117008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5274119008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5286008008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5357746008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5364804008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5175782008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5269583008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5153377008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5209661008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5383204008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5097046008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5385634008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4976328008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5357961008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5222289008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5197538008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5173031008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5230755008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5229558008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5287926008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5194529008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5100274008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5251832008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5385256008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4931772008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5077996008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4949336008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5098025008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5316565008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5304879008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5310996008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5388667008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5277044008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5222908008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5272637008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5362838008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4020350008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4926227008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5224564008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5383702008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5257689008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5290426008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5271346008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5254582008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5368076008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5383660008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5195866008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5123082008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5247640008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5251866008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5253339008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5153924008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5386182008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5324349008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5164820008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5139628008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5097490008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5385602008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5385651008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5385599008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5385715008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5179891008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4979585008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5138042008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5252781008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5363352008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5106199008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4935314008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5239772008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5290838008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5320469008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5231200008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5231205008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5018472008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5231612008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5254364008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5285246008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5025624008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4669581008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5271380008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5071132008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4980430008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4017331008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5265365008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5115935008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4613568008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5198108008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5198074008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5198255008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5160330008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5119713008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4938432008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4938436008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5112018008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4613592008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5135168008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4616971008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4951814008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4952051008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5264619008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4631822008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5076477008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5191785008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5061517008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5074217008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5208278008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5304242008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5096878008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5247407008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5066977008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4980427008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5239733008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5357739008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5370669008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5319626008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5319624008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5311234008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5319592008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5319696008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5319700008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5311237008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5311159008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5319554008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5311149008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5319702008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5137183008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5374778008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5343907008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5287327008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5223750008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5221916008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5250063008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4982193008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4595463008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4991194008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5301883008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5215130008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5197549008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5191621008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5365762008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5248494008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5125290008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4989155008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5082402008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5174743008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4887959008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5134895008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5286348008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5367585008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5109273008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5388612008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4926242008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4981828008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5238606008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5324758008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5385586008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5193428008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4502508008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5311463008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5309917008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5139038008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5211297008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5206978008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4593216008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5385217008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5250052008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5245851008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5285557008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5230394008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5123039008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5113224008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5101169008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5101173008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4899511008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5174755008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5146298008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5301737008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5310731008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5065894008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5383610008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5229345008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5368040008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5370690008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5073998008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5063007008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5301750008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5114768008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5290360008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5110511008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5389305008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5288742008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5368034008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5289450008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5367436008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5290468008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5325909008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5026097008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5174747008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5363469008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5368166008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5270442008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5150472008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5097742008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5257650008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5387083008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4970314008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4572744008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5211305008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5211241008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5304425008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5211498008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5203868008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5119468008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5157847008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5383114008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5205704008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4951844008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5251671008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5074908008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4778843008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5342935008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5305402008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5120512008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5231496008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5238296008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5131095008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5235692008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5075093008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5109135008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5205723008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5390022008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5226540008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5390028008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5284500008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5378146008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5228463008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5316593008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5066997008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5066995008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5017903008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5370615008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5311465008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5256303008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5251609008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5201264008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5138044008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5251612008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5013743008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5301958008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5368023008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5380379008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5107763008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5111783008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5208193008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5298359008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5203545008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5380327008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5108695008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4989788008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5380377008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5367026008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5350448008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5074937008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5305631008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5302779008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5305476008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "4720576008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5149802008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5281348008",
+      "reason": "missing_description_text"
+    },
+    {
+      "job_id": "5194810008",
+      "reason": "missing_description_text"
+    }
+  ],
+  "rejects_by_reason": {
+    "missing_description_text": 1437
+  },
+  "min_sample_used": 20,
+  "min_sample_overridden_below_default": false,
+  "gates": {
+    "role_filter": {
+      "filter_applied": false,
+      "synonyms": [],
+      "matched_count": 265
+    }
+  },
+  "status": "ranked",
+  "candidate_count": 265,
+  "zero_hit_rate": 0.717,
+  "low_coverage": true,
+  "skills": [
+    {
+      "id": "kubernetes",
+      "label": "Kubernetes",
+      "category": "infra",
+      "posting_count": 20,
+      "evidence": [
+        {
+          "job_id": "3d06b4bc-6a7b-4f73-b5c5-4544354e3d0f",
+          "source_url": "https://jobs.lever.co/palantir/3d06b4bc-6a7b-4f73-b5c5-4544354e3d0f"
+        },
+        {
+          "job_id": "ce20af4c-4de3-4079-bbdf-bc30a2e25404",
+          "source_url": "https://jobs.lever.co/palantir/ce20af4c-4de3-4079-bbdf-bc30a2e25404"
+        },
+        {
+          "job_id": "39c57909-ae76-4c86-9290-9fb50c689c4f",
+          "source_url": "https://jobs.lever.co/palantir/39c57909-ae76-4c86-9290-9fb50c689c4f"
+        },
+        {
+          "job_id": "55005ee7-4e06-4520-b569-f6e8f26745cb",
+          "source_url": "https://jobs.lever.co/palantir/55005ee7-4e06-4520-b569-f6e8f26745cb"
+        },
+        {
+          "job_id": "89a77547-8b74-45b2-8590-f04b16e19a59",
+          "source_url": "https://jobs.lever.co/palantir/89a77547-8b74-45b2-8590-f04b16e19a59"
+        },
+        {
+          "job_id": "26176860-7b27-412a-9959-d8b8705acf53",
+          "source_url": "https://jobs.lever.co/palantir/26176860-7b27-412a-9959-d8b8705acf53"
+        },
+        {
+          "job_id": "68d690cf-fc8a-4755-9b69-abe13f93d262",
+          "source_url": "https://jobs.lever.co/palantir/68d690cf-fc8a-4755-9b69-abe13f93d262"
+        },
+        {
+          "job_id": "b80d45be-7fe8-4a11-b159-65551320c61f",
+          "source_url": "https://jobs.lever.co/palantir/b80d45be-7fe8-4a11-b159-65551320c61f"
+        },
+        {
+          "job_id": "c38bb622-6f8e-43a1-8ae7-32291da328a8",
+          "source_url": "https://jobs.lever.co/palantir/c38bb622-6f8e-43a1-8ae7-32291da328a8"
+        },
+        {
+          "job_id": "832e4652-5088-4e5b-aeac-1e82ec3ebad4",
+          "source_url": "https://jobs.lever.co/palantir/832e4652-5088-4e5b-aeac-1e82ec3ebad4"
+        },
+        {
+          "job_id": "e47d4410-2542-47d8-b558-b5295fc28821",
+          "source_url": "https://jobs.lever.co/palantir/e47d4410-2542-47d8-b558-b5295fc28821"
+        },
+        {
+          "job_id": "cd2423c6-da68-430c-8be5-0ae7eea36497",
+          "source_url": "https://jobs.lever.co/palantir/cd2423c6-da68-430c-8be5-0ae7eea36497"
+        },
+        {
+          "job_id": "d5d83a8f-cb96-41cc-9612-c7224fbb2fbc",
+          "source_url": "https://jobs.lever.co/palantir/d5d83a8f-cb96-41cc-9612-c7224fbb2fbc"
+        },
+        {
+          "job_id": "8aec0fba-0ac9-48a5-8f54-f2d8465d6698",
+          "source_url": "https://jobs.lever.co/palantir/8aec0fba-0ac9-48a5-8f54-f2d8465d6698"
+        },
+        {
+          "job_id": "c0b60d64-1244-4270-9d55-14115c97c24b",
+          "source_url": "https://jobs.lever.co/palantir/c0b60d64-1244-4270-9d55-14115c97c24b"
+        },
+        {
+          "job_id": "e168a922-a2f0-45d0-912c-678d66e15118",
+          "source_url": "https://jobs.lever.co/palantir/e168a922-a2f0-45d0-912c-678d66e15118"
+        },
+        {
+          "job_id": "9265acce-12cd-4179-8c50-55d15963532b",
+          "source_url": "https://jobs.lever.co/palantir/9265acce-12cd-4179-8c50-55d15963532b"
+        },
+        {
+          "job_id": "15844944-fb69-4b57-9531-e988650b20c6",
+          "source_url": "https://jobs.lever.co/palantir/15844944-fb69-4b57-9531-e988650b20c6"
+        },
+        {
+          "job_id": "4d5a144e-87ea-45e2-a68c-3fad590629af",
+          "source_url": "https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af"
+        },
+        {
+          "job_id": "e1a6c138-98bf-45e2-97f7-2c70371cc38a",
+          "source_url": "https://jobs.lever.co/palantir/e1a6c138-98bf-45e2-97f7-2c70371cc38a"
+        }
+      ]
+    },
+    {
+      "id": "agentic_ai",
+      "label": "Agentic / AI agents",
+      "category": "llm_tooling",
+      "posting_count": 18,
+      "evidence": [
+        {
+          "job_id": "0bbfd4f4-41ff-4ec6-b73f-5200efd5d4d3",
+          "source_url": "https://jobs.lever.co/palantir/0bbfd4f4-41ff-4ec6-b73f-5200efd5d4d3"
+        },
+        {
+          "job_id": "fe2a8c69-49b7-405f-816c-a6c6f894399a",
+          "source_url": "https://jobs.lever.co/palantir/fe2a8c69-49b7-405f-816c-a6c6f894399a"
+        },
+        {
+          "job_id": "be4ab5cb-9caa-4c2a-97b9-c73805fca4fc",
+          "source_url": "https://jobs.lever.co/palantir/be4ab5cb-9caa-4c2a-97b9-c73805fca4fc"
+        },
+        {
+          "job_id": "e7100322-be11-40c8-9dba-7a21b7302c08",
+          "source_url": "https://jobs.lever.co/palantir/e7100322-be11-40c8-9dba-7a21b7302c08"
+        },
+        {
+          "job_id": "5614a901-ef96-4b9c-928d-4a9c338c8aad",
+          "source_url": "https://jobs.lever.co/palantir/5614a901-ef96-4b9c-928d-4a9c338c8aad"
+        },
+        {
+          "job_id": "5b1eac37-708b-4eb2-94f0-d2abe7945989",
+          "source_url": "https://jobs.lever.co/palantir/5b1eac37-708b-4eb2-94f0-d2abe7945989"
+        },
+        {
+          "job_id": "144f32bc-21e5-42bd-9710-7165a22d51e1",
+          "source_url": "https://jobs.lever.co/palantir/144f32bc-21e5-42bd-9710-7165a22d51e1"
+        },
+        {
+          "job_id": "146aba99-2a9a-44ee-9fb3-42dd1e211221",
+          "source_url": "https://jobs.lever.co/palantir/146aba99-2a9a-44ee-9fb3-42dd1e211221"
+        },
+        {
+          "job_id": "bb7af139-064c-4a59-a784-9ba8c4324d21",
+          "source_url": "https://jobs.lever.co/palantir/bb7af139-064c-4a59-a784-9ba8c4324d21"
+        },
+        {
+          "job_id": "88f8f593-af1f-4d27-9042-454c24a64d3f",
+          "source_url": "https://jobs.lever.co/palantir/88f8f593-af1f-4d27-9042-454c24a64d3f"
+        },
+        {
+          "job_id": "bba1ecbc-e56d-48b0-b33a-aefcbffbd655",
+          "source_url": "https://jobs.lever.co/palantir/bba1ecbc-e56d-48b0-b33a-aefcbffbd655"
+        },
+        {
+          "job_id": "d40d5d19-8f9e-4e6b-b4d3-b7457c90adec",
+          "source_url": "https://jobs.lever.co/palantir/d40d5d19-8f9e-4e6b-b4d3-b7457c90adec"
+        },
+        {
+          "job_id": "d7030550-f80f-422c-965f-3120db433dea",
+          "source_url": "https://jobs.lever.co/palantir/d7030550-f80f-422c-965f-3120db433dea"
+        },
+        {
+          "job_id": "3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+          "source_url": "https://jobs.lever.co/palantir/3b4ae28e-c4f2-4654-83b4-64366bfe72fa"
+        },
+        {
+          "job_id": "cf76738e-3030-42fa-92ac-a9446df956fc",
+          "source_url": "https://jobs.lever.co/palantir/cf76738e-3030-42fa-92ac-a9446df956fc"
+        },
+        {
+          "job_id": "15844944-fb69-4b57-9531-e988650b20c6",
+          "source_url": "https://jobs.lever.co/palantir/15844944-fb69-4b57-9531-e988650b20c6"
+        },
+        {
+          "job_id": "4d5a144e-87ea-45e2-a68c-3fad590629af",
+          "source_url": "https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af"
+        },
+        {
+          "job_id": "e1a6c138-98bf-45e2-97f7-2c70371cc38a",
+          "source_url": "https://jobs.lever.co/palantir/e1a6c138-98bf-45e2-97f7-2c70371cc38a"
+        }
+      ]
+    },
+    {
+      "id": "typescript",
+      "label": "TypeScript",
+      "category": "language",
+      "posting_count": 15,
+      "evidence": [
+        {
+          "job_id": "1b6f1d82-d459-4dea-8bc2-8d2ffe6f881a",
+          "source_url": "https://jobs.lever.co/palantir/1b6f1d82-d459-4dea-8bc2-8d2ffe6f881a"
+        },
+        {
+          "job_id": "2d8b7eaa-5c08-44ef-a0f0-5a96cee2794d",
+          "source_url": "https://jobs.lever.co/palantir/2d8b7eaa-5c08-44ef-a0f0-5a96cee2794d"
+        },
+        {
+          "job_id": "c2d11af1-5b84-4be0-92ac-36113fb8f2b5",
+          "source_url": "https://jobs.lever.co/palantir/c2d11af1-5b84-4be0-92ac-36113fb8f2b5"
+        },
+        {
+          "job_id": "dc02f308-bbcc-4163-b4fb-3f68efb2ce24",
+          "source_url": "https://jobs.lever.co/palantir/dc02f308-bbcc-4163-b4fb-3f68efb2ce24"
+        },
+        {
+          "job_id": "94984771-0704-446c-88c6-91ce748f6d92",
+          "source_url": "https://jobs.lever.co/palantir/94984771-0704-446c-88c6-91ce748f6d92"
+        },
+        {
+          "job_id": "c34b424e-caf2-455a-b104-ae1096ccca29",
+          "source_url": "https://jobs.lever.co/palantir/c34b424e-caf2-455a-b104-ae1096ccca29"
+        },
+        {
+          "job_id": "d372c805-d0cd-4a10-9522-fbecc78d6f3e",
+          "source_url": "https://jobs.lever.co/palantir/d372c805-d0cd-4a10-9522-fbecc78d6f3e"
+        },
+        {
+          "job_id": "0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+          "source_url": "https://jobs.lever.co/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278"
+        },
+        {
+          "job_id": "18d901fc-93bb-4d18-9f04-c72031e20d79",
+          "source_url": "https://jobs.lever.co/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79"
+        },
+        {
+          "job_id": "f362d7aa-360d-4059-ab38-f482742693b3",
+          "source_url": "https://jobs.lever.co/palantir/f362d7aa-360d-4059-ab38-f482742693b3"
+        },
+        {
+          "job_id": "4abf26b4-795c-420a-bf22-1ab98db268b4",
+          "source_url": "https://jobs.lever.co/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4"
+        },
+        {
+          "job_id": "7d75bed5-45d8-4876-840a-2d92ea79c98d",
+          "source_url": "https://jobs.lever.co/palantir/7d75bed5-45d8-4876-840a-2d92ea79c98d"
+        },
+        {
+          "job_id": "15844944-fb69-4b57-9531-e988650b20c6",
+          "source_url": "https://jobs.lever.co/palantir/15844944-fb69-4b57-9531-e988650b20c6"
+        },
+        {
+          "job_id": "4d5a144e-87ea-45e2-a68c-3fad590629af",
+          "source_url": "https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af"
+        },
+        {
+          "job_id": "e1a6c138-98bf-45e2-97f7-2c70371cc38a",
+          "source_url": "https://jobs.lever.co/palantir/e1a6c138-98bf-45e2-97f7-2c70371cc38a"
+        }
+      ]
+    },
+    {
+      "id": "embeddings",
+      "label": "Embeddings",
+      "category": "llm_tooling",
+      "posting_count": 14,
+      "evidence": [
+        {
+          "job_id": "96a0ce26-cf84-4fa8-934b-acc4363620b2",
+          "source_url": "https://jobs.lever.co/palantir/96a0ce26-cf84-4fa8-934b-acc4363620b2"
+        },
+        {
+          "job_id": "1bb19522-3936-4adc-9ced-c3df8b5900b9",
+          "source_url": "https://jobs.lever.co/palantir/1bb19522-3936-4adc-9ced-c3df8b5900b9"
+        },
+        {
+          "job_id": "5168e8fd-fec1-4fea-b7a1-81bdaea65850",
+          "source_url": "https://jobs.lever.co/palantir/5168e8fd-fec1-4fea-b7a1-81bdaea65850"
+        },
+        {
+          "job_id": "dab396d4-2f14-4796-aac0-0d82883dccf0",
+          "source_url": "https://jobs.lever.co/palantir/dab396d4-2f14-4796-aac0-0d82883dccf0"
+        },
+        {
+          "job_id": "13f99633-43b5-4459-8e84-25073f257c18",
+          "source_url": "https://jobs.lever.co/palantir/13f99633-43b5-4459-8e84-25073f257c18"
+        },
+        {
+          "job_id": "2aa14e4f-d406-486e-9aa8-6ff3358d70a0",
+          "source_url": "https://jobs.lever.co/palantir/2aa14e4f-d406-486e-9aa8-6ff3358d70a0"
+        },
+        {
+          "job_id": "2e6b0ac8-83e9-4be5-a3aa-cf319f751728",
+          "source_url": "https://jobs.lever.co/palantir/2e6b0ac8-83e9-4be5-a3aa-cf319f751728"
+        },
+        {
+          "job_id": "341d5cae-a473-4813-9a6c-0f67fcc1b253",
+          "source_url": "https://jobs.lever.co/palantir/341d5cae-a473-4813-9a6c-0f67fcc1b253"
+        },
+        {
+          "job_id": "e500bcf3-19d8-4d3c-b340-4d76e4a55b40",
+          "source_url": "https://jobs.lever.co/palantir/e500bcf3-19d8-4d3c-b340-4d76e4a55b40"
+        },
+        {
+          "job_id": "b4aa51a2-bc43-4d67-bf55-12db7feefb3a",
+          "source_url": "https://jobs.lever.co/palantir/b4aa51a2-bc43-4d67-bf55-12db7feefb3a"
+        },
+        {
+          "job_id": "484658a9-d6da-4d5f-9ab3-7c9f6ae3cd71",
+          "source_url": "https://jobs.lever.co/palantir/484658a9-d6da-4d5f-9ab3-7c9f6ae3cd71"
+        },
+        {
+          "job_id": "5802024f-0e9c-4b58-8de0-0ecd52c234e3",
+          "source_url": "https://jobs.lever.co/palantir/5802024f-0e9c-4b58-8de0-0ecd52c234e3"
+        },
+        {
+          "job_id": "ef824a5d-0932-4f96-9347-2e66cd5a7b83",
+          "source_url": "https://jobs.lever.co/palantir/ef824a5d-0932-4f96-9347-2e66cd5a7b83"
+        },
+        {
+          "job_id": "fef637bd-60f6-4603-b749-14e609c473a5",
+          "source_url": "https://jobs.lever.co/palantir/fef637bd-60f6-4603-b749-14e609c473a5"
+        }
+      ]
+    },
+    {
+      "id": "distributed_systems",
+      "label": "Distributed systems",
+      "category": "practice",
+      "posting_count": 9,
+      "evidence": [
+        {
+          "job_id": "6fe5515f-f677-4d98-8ac2-1775a425f5e7",
+          "source_url": "https://jobs.lever.co/palantir/6fe5515f-f677-4d98-8ac2-1775a425f5e7"
+        },
+        {
+          "job_id": "f70cdff7-c62f-4b73-a136-909e5e3d1891",
+          "source_url": "https://jobs.lever.co/palantir/f70cdff7-c62f-4b73-a136-909e5e3d1891"
+        },
+        {
+          "job_id": "fb2d3222-dbd8-4e03-8d39-47b820e9509c",
+          "source_url": "https://jobs.lever.co/palantir/fb2d3222-dbd8-4e03-8d39-47b820e9509c"
+        },
+        {
+          "job_id": "3d06b4bc-6a7b-4f73-b5c5-4544354e3d0f",
+          "source_url": "https://jobs.lever.co/palantir/3d06b4bc-6a7b-4f73-b5c5-4544354e3d0f"
+        },
+        {
+          "job_id": "2cd25c0b-088d-4a5c-9b96-1165a33fe652",
+          "source_url": "https://jobs.lever.co/palantir/2cd25c0b-088d-4a5c-9b96-1165a33fe652"
+        },
+        {
+          "job_id": "b5ad6660-8145-4be5-97e2-3799f2912f5b",
+          "source_url": "https://jobs.lever.co/palantir/b5ad6660-8145-4be5-97e2-3799f2912f5b"
+        },
+        {
+          "job_id": "832e4652-5088-4e5b-aeac-1e82ec3ebad4",
+          "source_url": "https://jobs.lever.co/palantir/832e4652-5088-4e5b-aeac-1e82ec3ebad4"
+        },
+        {
+          "job_id": "e47d4410-2542-47d8-b558-b5295fc28821",
+          "source_url": "https://jobs.lever.co/palantir/e47d4410-2542-47d8-b558-b5295fc28821"
+        },
+        {
+          "job_id": "397fb983-47b7-4a53-a7df-f080f43f7720",
+          "source_url": "https://jobs.lever.co/palantir/397fb983-47b7-4a53-a7df-f080f43f7720"
+        }
+      ]
+    },
+    {
+      "id": "spark",
+      "label": "Apache Spark",
+      "category": "data_infra",
+      "posting_count": 8,
+      "evidence": [
+        {
+          "job_id": "94984771-0704-446c-88c6-91ce748f6d92",
+          "source_url": "https://jobs.lever.co/palantir/94984771-0704-446c-88c6-91ce748f6d92"
+        },
+        {
+          "job_id": "c34b424e-caf2-455a-b104-ae1096ccca29",
+          "source_url": "https://jobs.lever.co/palantir/c34b424e-caf2-455a-b104-ae1096ccca29"
+        },
+        {
+          "job_id": "d372c805-d0cd-4a10-9522-fbecc78d6f3e",
+          "source_url": "https://jobs.lever.co/palantir/d372c805-d0cd-4a10-9522-fbecc78d6f3e"
+        },
+        {
+          "job_id": "0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+          "source_url": "https://jobs.lever.co/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278"
+        },
+        {
+          "job_id": "18d901fc-93bb-4d18-9f04-c72031e20d79",
+          "source_url": "https://jobs.lever.co/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79"
+        },
+        {
+          "job_id": "f362d7aa-360d-4059-ab38-f482742693b3",
+          "source_url": "https://jobs.lever.co/palantir/f362d7aa-360d-4059-ab38-f482742693b3"
+        },
+        {
+          "job_id": "4abf26b4-795c-420a-bf22-1ab98db268b4",
+          "source_url": "https://jobs.lever.co/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4"
+        },
+        {
+          "job_id": "7d75bed5-45d8-4876-840a-2d92ea79c98d",
+          "source_url": "https://jobs.lever.co/palantir/7d75bed5-45d8-4876-840a-2d92ea79c98d"
+        }
+      ]
+    },
+    {
+      "id": "fine_tuning",
+      "label": "Fine-tuning",
+      "category": "llm_tooling",
+      "posting_count": 7,
+      "evidence": [
+        {
+          "job_id": "10dfc8bc-99ad-4ca2-ab76-853cb90a92c2",
+          "source_url": "https://jobs.lever.co/palantir/10dfc8bc-99ad-4ca2-ab76-853cb90a92c2"
+        },
+        {
+          "job_id": "ab7e3425-81d5-4705-a7b5-cd60c8a45cdb",
+          "source_url": "https://jobs.lever.co/palantir/ab7e3425-81d5-4705-a7b5-cd60c8a45cdb"
+        },
+        {
+          "job_id": "1345438c-ebfc-4fa5-b545-30c1414f317c",
+          "source_url": "https://jobs.lever.co/palantir/1345438c-ebfc-4fa5-b545-30c1414f317c"
+        },
+        {
+          "job_id": "a8174f9c-6f46-46b4-8e15-d1ff9e37c9eb",
+          "source_url": "https://jobs.lever.co/palantir/a8174f9c-6f46-46b4-8e15-d1ff9e37c9eb"
+        },
+        {
+          "job_id": "d33e0c31-ac7e-4f57-ba74-36f2df6ae2f5",
+          "source_url": "https://jobs.lever.co/palantir/d33e0c31-ac7e-4f57-ba74-36f2df6ae2f5"
+        },
+        {
+          "job_id": "7177acab-5c64-4005-9b28-93f33b3e172a",
+          "source_url": "https://jobs.lever.co/palantir/7177acab-5c64-4005-9b28-93f33b3e172a"
+        },
+        {
+          "job_id": "a92b55d0-1d36-4884-8e65-f456450b3a74",
+          "source_url": "https://jobs.lever.co/palantir/a92b55d0-1d36-4884-8e65-f456450b3a74"
+        }
+      ]
+    },
+    {
+      "id": "javascript",
+      "label": "JavaScript",
+      "category": "language",
+      "posting_count": 4,
+      "evidence": [
+        {
+          "job_id": "1b6f1d82-d459-4dea-8bc2-8d2ffe6f881a",
+          "source_url": "https://jobs.lever.co/palantir/1b6f1d82-d459-4dea-8bc2-8d2ffe6f881a"
+        },
+        {
+          "job_id": "2d8b7eaa-5c08-44ef-a0f0-5a96cee2794d",
+          "source_url": "https://jobs.lever.co/palantir/2d8b7eaa-5c08-44ef-a0f0-5a96cee2794d"
+        },
+        {
+          "job_id": "c2d11af1-5b84-4be0-92ac-36113fb8f2b5",
+          "source_url": "https://jobs.lever.co/palantir/c2d11af1-5b84-4be0-92ac-36113fb8f2b5"
+        },
+        {
+          "job_id": "dc02f308-bbcc-4163-b4fb-3f68efb2ce24",
+          "source_url": "https://jobs.lever.co/palantir/dc02f308-bbcc-4163-b4fb-3f68efb2ce24"
+        }
+      ]
+    },
+    {
+      "id": "docker",
+      "label": "Docker",
+      "category": "infra",
+      "posting_count": 2,
+      "evidence": [
+        {
+          "job_id": "832e4652-5088-4e5b-aeac-1e82ec3ebad4",
+          "source_url": "https://jobs.lever.co/palantir/832e4652-5088-4e5b-aeac-1e82ec3ebad4"
+        },
+        {
+          "job_id": "e47d4410-2542-47d8-b558-b5295fc28821",
+          "source_url": "https://jobs.lever.co/palantir/e47d4410-2542-47d8-b558-b5295fc28821"
+        }
+      ]
+    },
+    {
+      "id": "python",
+      "label": "Python",
+      "category": "language",
+      "posting_count": 2,
+      "evidence": [
+        {
+          "job_id": "1b6f1d82-d459-4dea-8bc2-8d2ffe6f881a",
+          "source_url": "https://jobs.lever.co/palantir/1b6f1d82-d459-4dea-8bc2-8d2ffe6f881a"
+        },
+        {
+          "job_id": "a753a9e7-a361-426b-9c25-3cf2488c1730",
+          "source_url": "https://jobs.lever.co/palantir/a753a9e7-a361-426b-9c25-3cf2488c1730"
+        }
+      ]
+    },
+    {
+      "id": "rust",
+      "label": "Rust",
+      "category": "language",
+      "posting_count": 1,
+      "evidence": [
+        {
+          "job_id": "397fb983-47b7-4a53-a7df-f080f43f7720",
+          "source_url": "https://jobs.lever.co/palantir/397fb983-47b7-4a53-a7df-f080f43f7720"
+        }
+      ]
+    }
+  ]
+}

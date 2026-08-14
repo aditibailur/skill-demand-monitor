@@ -1,5 +1,7 @@
 node_modules/
 .DS_Store
+__pycache__/
+*.pyc
 
 # Personal data — never commit. See private/README.md.
 private/*
