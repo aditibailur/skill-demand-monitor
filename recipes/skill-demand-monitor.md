@@ -77,7 +77,7 @@ Fields: `_tool, _recipe, generated, config, role_filter, taxonomy, total_posting
 ### Human report
 File: `<out-dir>/skill-demand.md` (or `--md` path).
 Reader: the student (or any user of this tool) deciding what to study next or how to position an application.
-Sections: run summary, gates table (with failure-path detail), ranked skill table with evidence links (only if `status: "ranked"`), verified-vs-inferred boundary.
+Sections: a plain-English "In short" headline first; if `--profile` was given and the run ranked, a frequency-sorted "skills you don't have evidence for yet" list; the full ranked skill table with evidence links; the verified-vs-inferred boundary; and the technical gates table (with failure-path detail) last, for anyone who wants to audit the run rather than just read the answer.
 Decision enabled: which skills to prioritize learning or highlighting — left explicitly to the human; see failure mode 5 in the card.
 
 ## 7. Verification Checks

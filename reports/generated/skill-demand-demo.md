@@ -1,17 +1,28 @@
 # Skill-Demand Monitor report — 2026-08-14
 
-*Promotes `recipes/skill-demand-monitor.md` from DRAFT to RUNNABLE. Taxonomy: ai-engineering-skills@0.1.0 (human-curated, 36 skills). Role filter: "ai engineer".*
+*Role filter: "ai engineer" · Taxonomy: ai-engineering-skills@0.1.0 (36 human-curated skills).*
 
-## Gates
+## In short
 
-| Gate | Result | Detail |
-|---|---|---|
-| 1. Schema | clean | 28 ingested, 28 valid, 0 rejected |
-| 2. Role filter | matched | 22 of 28 matched synonyms [ai engineer, genai engineer, llm engineer] |
-| 3. Sample size | pass (22 ≥ 20) | min_sample=20 [DEFINE] |
-| 4. Taxonomy coverage | ok | coverage_floor=40% [DEFINE] |
+**22 of 28 postings matched "ai engineer" — enough data to trust this ranking.** Top skill: **Python (100% of postings)**.
 
-## Ranked skill demand (21 skills found across 22 candidate postings)
+### Skills you don't have evidence for yet
+
+Sorted by how often they come up (most-mentioned first). This is a **frequency list, not a priority list** — deciding which gap matters most for your situation is your call, not this tool's (see Verified vs. inferred below).
+
+- **OpenAI API** — mentioned in 11/22 postings (50%)
+- **Prompt engineering** — mentioned in 10/22 postings (45%)
+- **Vector database** — mentioned in 10/22 postings (45%)
+- **LangChain** — mentioned in 9/22 postings (41%)
+- **Embeddings** — mentioned in 8/22 postings (36%)
+- **Kubernetes** — mentioned in 8/22 postings (36%)
+- **PyTorch** — mentioned in 8/22 postings (36%)
+- **Retrieval-Augmented Generation (RAG)** — mentioned in 8/22 postings (36%)
+- **Fine-tuning** — mentioned in 7/22 postings (32%)
+- **Agentic / AI agents** — mentioned in 6/22 postings (27%)
+
+
+## Full ranked list (21 skills found across 22 candidate postings)
 
 | Skill | Category | Postings | % of candidates | Have evidence? | Sample evidence |
 |---|---|---|---|---|---|
@@ -39,7 +50,16 @@
 
 ## Verified vs. inferred
 - Posting fields (title, company, URL) — **record** (from the input file).
-- Skill mention / posting counts and their evidence links — **script-output** (deterministic regex match against a dated taxonomy; see coverage gate above for confidence).
+- Skill mention / posting counts and their evidence links — **script-output** (deterministic regex match against a dated taxonomy; see coverage note above for confidence).
 - Which gap matters most to learn next — **not computed here**. Frequency and profile-evidence are reported as facts about the input; prioritizing among them is a human judgment call (`recipes/skill-demand-monitor.card.md`, failure mode 5).
+
+## Technical detail: gates
+
+| Gate | Result | Detail |
+|---|---|---|
+| 1. Schema | clean | 28 ingested, 28 valid, 0 rejected |
+| 2. Role filter | matched | 22 of 28 matched synonyms [ai engineer, genai engineer, llm engineer] |
+| 3. Sample size | pass (22 ≥ 20) | min_sample=20 [DEFINE] |
+| 4. Taxonomy coverage | ok | coverage_floor=40% [DEFINE] |
 
 *Every count above traces to specific job_ids. If you cannot find a skill's evidence postings, distrust the count before your confusion.*

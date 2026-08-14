@@ -114,21 +114,46 @@ function applyProfile(skills, profile) {
 function renderMarkdown(result, meta) {
   const o = [];
   o.push(`# Skill-Demand Monitor report — ${meta.when}`);
-  o.push(`\n*Promotes \`recipes/skill-demand-monitor.md\` from DRAFT to RUNNABLE. Taxonomy: ${meta.taxonomyVersion} (human-curated, ${meta.skillCount} skills). Role filter: ${meta.roleFilter ? `"${meta.roleFilter}"` : 'none (all postings)'}.*\n`);
+  o.push(`\n*Role filter: ${meta.roleFilter ? `"${meta.roleFilter}"` : 'none (all postings)'} · Taxonomy: ${meta.taxonomyVersion} (${meta.skillCount} human-curated skills).*\n`);
 
-  o.push('## Gates\n');
-  o.push('| Gate | Result | Detail |');
-  o.push('|---|---|---|');
-  o.push(`| 1. Schema | ${result.rejects.length ? 'partial' : 'clean'} | ${result.total_postings_ingested} ingested, ${result.valid_count} valid, ${result.rejects.length} rejected |`);
-  o.push(`| 2. Role filter | ${result.gates.role_filter.filter_applied ? (result.gates.role_filter.matched_count > 0 ? 'matched' : '**HALT — 0 matches**') : 'not applied'} | ${result.gates.role_filter.filter_applied ? `${result.gates.role_filter.matched_count} of ${result.valid_count} matched synonyms [${result.gates.role_filter.synonyms.join(', ')}]` : '—'} |`);
-  if (result.status === 'role_filter_matched_nothing')
-    o.push(`| 3. Sample size | not reached | gate 2 halted the run first |`);
-  else
-    o.push(`| 3. Sample size | ${result.status === 'insufficient_sample' ? `**HALT — ${result.candidate_count} < ${CONFIG.min_sample}**` : `pass (${result.candidate_count} ≥ ${CONFIG.min_sample})`} | min_sample=${CONFIG.min_sample} [DEFINE] |`);
-  if (result.status === 'ranked')
-    o.push(`| 4. Taxonomy coverage | ${result.low_coverage ? `**low coverage — ${(result.zero_hit_rate * 100).toFixed(0)}% of postings matched nothing**` : 'ok'} | coverage_floor=${(CONFIG.coverage_floor * 100).toFixed(0)}% [DEFINE] |`);
+  // ── Plain-English headline, first, before any table ────────────────────
+  if (result.status === 'role_filter_matched_nothing') {
+    o.push(`## In short\n`);
+    o.push(`**No postings matched "${meta.roleFilter}."** Nothing to report — try a broader or differently-worded role filter, or check that your postings actually contain that title.\n`);
+  } else if (result.status === 'insufficient_sample') {
+    o.push(`## In short\n`);
+    o.push(`**Only ${result.candidate_count} posting(s) matched — not enough to trust a ranking** (need at least ${CONFIG.min_sample}). This is the tool refusing to guess rather than showing you a confident-looking answer built on too little data. Broaden your role filter or collect more postings and try again.\n`);
+  } else {
+    const top = result.skills[0];
+    o.push(`## In short\n`);
+    o.push(`**${result.candidate_count} of ${result.total_postings_ingested} postings matched${meta.roleFilter ? ` "${meta.roleFilter}"` : ''} — enough data to trust this ranking.** Top skill: **${top ? `${top.label} (${((top.posting_count / result.candidate_count) * 100).toFixed(0)}% of postings)` : 'none found'}**.${result.low_coverage ? ' **Caution:** many postings matched no known skill — see the coverage warning below.' : ''}\n`);
+
+    const hasProfile = result.skills.some((s) => 'has_evidence' in s);
+    if (hasProfile) {
+      const gaps = result.skills.filter((s) => !s.has_evidence);
+      o.push(`### Skills you don't have evidence for yet\n`);
+      if (gaps.length === 0) {
+        o.push(`None — your profile already covers every skill found in these postings.\n`);
+      } else {
+        o.push(`Sorted by how often they come up (most-mentioned first). This is a **frequency list, not a priority list** — deciding which gap matters most for your situation is your call, not this tool's (see Verified vs. inferred below).\n`);
+        for (const s of gaps.slice(0, 10)) {
+          o.push(`- **${s.label}** — mentioned in ${s.posting_count}/${result.candidate_count} postings (${((s.posting_count / result.candidate_count) * 100).toFixed(0)}%)`);
+        }
+        o.push('');
+      }
+    }
+  }
 
   if (result.status !== 'ranked') {
+    o.push(`## Technical detail: gates\n`);
+    o.push('| Gate | Result | Detail |');
+    o.push('|---|---|---|');
+    o.push(`| 1. Schema | ${result.rejects.length ? 'partial' : 'clean'} | ${result.total_postings_ingested} ingested, ${result.valid_count} valid, ${result.rejects.length} rejected |`);
+    o.push(`| 2. Role filter | ${result.gates.role_filter.filter_applied ? (result.gates.role_filter.matched_count > 0 ? 'matched' : '**HALT — 0 matches**') : 'not applied'} | ${result.gates.role_filter.filter_applied ? `${result.gates.role_filter.matched_count} of ${result.valid_count} matched synonyms [${result.gates.role_filter.synonyms.join(', ')}]` : '—'} |`);
+    if (result.status === 'role_filter_matched_nothing')
+      o.push(`| 3. Sample size | not reached | gate 2 halted the run first |`);
+    else
+      o.push(`| 3. Sample size | **HALT — ${result.candidate_count} < ${CONFIG.min_sample}** | min_sample=${CONFIG.min_sample} [DEFINE] |`);
     o.push(`\n**Run halted at status \`${result.status}\` — no ranked list is reported.** This is a deliberate gate, not an error: printing a ranking on zero-match or too-thin a sample would be exactly the "ran, looked reasonable, was wrong" failure this project exists to avoid.\n`);
     return o.join('\n') + '\n';
   }
@@ -136,7 +161,7 @@ function renderMarkdown(result, meta) {
   if (result.low_coverage)
     o.push(`\n> **Low taxonomy coverage.** ${(result.zero_hit_rate * 100).toFixed(0)}% of the ${result.candidate_count} candidate postings matched zero taxonomy skills — the taxonomy (\`${meta.taxonomyVersion}\`, ${meta.skillCount} entries) is likely missing terms for this role/company mix. Treat the ranking below as partial coverage, not a comprehensive signal.\n`);
 
-  o.push(`\n## Ranked skill demand (${result.skills.length} skills found across ${result.candidate_count} candidate postings)\n`);
+  o.push(`\n## Full ranked list (${result.skills.length} skills found across ${result.candidate_count} candidate postings)\n`);
   const hasProfile = result.skills.some((s) => 'has_evidence' in s);
   o.push(`| Skill | Category | Postings | % of candidates | ${hasProfile ? 'Have evidence? | ' : ''}Sample evidence |`);
   o.push(`|---|---|---|---|${hasProfile ? '---|' : ''}---|`);
@@ -149,8 +174,16 @@ function renderMarkdown(result, meta) {
 
   o.push('\n## Verified vs. inferred');
   o.push('- Posting fields (title, company, URL) — **record** (from the input file).');
-  o.push('- Skill mention / posting counts and their evidence links — **script-output** (deterministic regex match against a dated taxonomy; see coverage gate above for confidence).');
+  o.push('- Skill mention / posting counts and their evidence links — **script-output** (deterministic regex match against a dated taxonomy; see coverage note above for confidence).');
   o.push('- Which gap matters most to learn next — **not computed here**. Frequency and profile-evidence are reported as facts about the input; prioritizing among them is a human judgment call (`recipes/skill-demand-monitor.card.md`, failure mode 5).');
+
+  o.push(`\n## Technical detail: gates\n`);
+  o.push('| Gate | Result | Detail |');
+  o.push('|---|---|---|');
+  o.push(`| 1. Schema | ${result.rejects.length ? 'partial' : 'clean'} | ${result.total_postings_ingested} ingested, ${result.valid_count} valid, ${result.rejects.length} rejected |`);
+  o.push(`| 2. Role filter | ${result.gates.role_filter.filter_applied ? 'matched' : 'not applied'} | ${result.gates.role_filter.filter_applied ? `${result.gates.role_filter.matched_count} of ${result.valid_count} matched synonyms [${result.gates.role_filter.synonyms.join(', ')}]` : '—'} |`);
+  o.push(`| 3. Sample size | pass (${result.candidate_count} ≥ ${CONFIG.min_sample}) | min_sample=${CONFIG.min_sample} [DEFINE] |`);
+  o.push(`| 4. Taxonomy coverage | ${result.low_coverage ? `**low coverage — ${(result.zero_hit_rate * 100).toFixed(0)}% of postings matched nothing**` : 'ok'} | coverage_floor=${(CONFIG.coverage_floor * 100).toFixed(0)}% [DEFINE] |`);
   o.push('\n*Every count above traces to specific job_ids. If you cannot find a skill\'s evidence postings, distrust the count before your confusion.*');
   return o.join('\n') + '\n';
 }
