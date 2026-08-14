@@ -6,6 +6,8 @@
   "description": "Capstone contribution to The Reallocation Engine: promotes the skill-demand-monitor recipe from DRAFT to RUNNABLE.",
   "scripts": {
     "verify": "node scripts/conformance.mjs",
-    "doctor": "node scripts/doctor.mjs"
+    "doctor": "node scripts/doctor.mjs",
+    "skill-demand": "node scripts/score/skill-demand-monitor.mjs",
+    "skill-demand:test": "node scripts/score/skill-demand-monitor.test.mjs"
   }
 }
