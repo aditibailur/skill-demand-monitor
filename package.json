@@ -1,0 +1,11 @@
+{
+  "name": "skill-demand-monitor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Capstone contribution to The Reallocation Engine: promotes the skill-demand-monitor recipe from DRAFT to RUNNABLE.",
+  "scripts": {
+    "verify": "node scripts/conformance.mjs",
+    "doctor": "node scripts/doctor.mjs"
+  }
+}

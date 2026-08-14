@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+
+# Personal data — never commit. See private/README.md.
+private/*
+!private/README.md
+
+# Generated reports are evidence, not source of truth; keep the dir but not stray local runs.
+reports/generated/*.local.*
