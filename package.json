@@ -8,6 +8,7 @@
     "verify": "node scripts/conformance.mjs",
     "doctor": "node scripts/doctor.mjs",
     "skill-demand": "node scripts/score/skill-demand-monitor.mjs",
-    "skill-demand:test": "node scripts/score/skill-demand-monitor.test.mjs"
+    "skill-demand:test": "node scripts/score/skill-demand-monitor.test.mjs",
+    "fetch-postings": "python3 scripts/ats/fetch-real-postings.py"
   }
 }

@@ -48,7 +48,7 @@ for (const [name, cmd] of Object.entries(pkg.scripts || {})) {
 
 // --- data + script dirs ---------------------------------------------------
 console.log('\nDOMAIN DIRECTORIES');
-for (const d of ['data/examples', 'scripts/score', 'recipes', 'reports/generated', 'logs', 'private'])
+for (const d of ['data/examples', 'scripts/score', 'scripts/ats', 'recipes', 'reports/generated', 'logs', 'private'])
   console.log(`  ${fs.existsSync(d) ? '✓' : '—'} ${d}`);
 
 // --- privacy: no real personal data may be git-tracked --------------------

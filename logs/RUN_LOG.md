@@ -1,5 +1,48 @@
 # RUN_LOG
 
+## 2026-08-14 — brought the ATS scrapers in-repo (scope decision, logged)
+
+- **By:** Aditi Bailur
+
+Previously, getting real postings required a second repo
+(`the-reallocation-engine`) checked out on disk and manually `cd`-ing into its
+`scripts/ats/` to run the Python scrapers, then combining their output by
+hand. Chose to copy the scraper stack into this repo instead of writing a
+cross-repo wrapper, after weighing the tradeoff explicitly:
+
+- **Copy in (chosen):** self-contained, no dependency on the other repo
+  existing on disk. Cost: duplicates code that isn't this contribution's own
+  work, and will silently drift if upstream fixes it (e.g. the
+  `description_text` bug documented in `scripts/ats/README.md`).
+- **Wrapper calling out to the other repo (not chosen):** no duplication, but
+  requires the sibling repo to exist at a known path.
+
+**What was copied, verbatim, from `github.com/nikbearbrown/the-reallocation-engine`:**
+`scripts/ats/scrapers/{common,greenhouse,lever}/` (the Greenhouse and Lever
+production scrapers plus their shared utilities). Not this project's own
+work — provenance and the known Greenhouse `description_text` limitation are
+documented in `scripts/ats/README.md`, not hidden.
+
+**What's new, actually written for this project:** `scripts/ats/fetch-real-postings.py`
+— combines multiple companies' scrapes into one file matching
+skill-demand-monitor's input schema, in one command instead of three manual
+steps. Wired into `package.json` as `npm run fetch-postings`.
+
+**Verified:** re-ran the copied Lever scraper standalone from its new location
+against Palantir — 265 real jobs, matching the original location's earlier
+result exactly. Ran `fetch-real-postings.py` against Anthropic (Greenhouse)
+and Palantir (Lever) combined, piped straight into `skill-demand-monitor.mjs`
+end-to-end from within this repo — ranked correctly, `low_coverage: true` as
+expected given the mix. `npm run verify`/`doctor`/`skill-demand:test` all
+still pass (30 files now conform, up from 16 — 13 new `.py` files). Cleaned
+up `__pycache__/` directories the Python runs created before committing;
+added `__pycache__/` and `*.pyc` to `.gitignore`.
+
+**The core contribution's boundary is unchanged:** `skill-demand-monitor.mjs`
+itself still does not scrape — it only reports on postings it's given. The
+scraper copy is local convenience tooling bundled in the same repo, not a
+change to what the promoted recipe does or claims.
+
 ## 2026-08-14 — first real run against live postings; a real bug found and fixed
 
 - **Recipe:** `recipes/skill-demand-monitor.md` v1.0.0
